@@ -16,14 +16,27 @@ img{display:block;width:100%;aspect-ratio:1.6;border-radius:9px;border:1px solid
 h2{font-size:22px;letter-spacing:-.035em;margin:16px 0 3px}
 span{float:right;font-weight:400}
 a:hover h2,a:focus-visible h2{color:#216554;text-decoration:underline;text-underline-offset:4px}
+article{position:relative;align-self:start}
+.preview::after{content:"";position:absolute;inset:0}
+.details{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+.guide{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-block:-10px;color:#216554;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#21655470}
+.guide:hover,.guide:focus-visible{text-decoration-color:currentColor;color:#133f35}
 @media(max-width:700px){header{display:block}header p{margin-top:14px}body{padding:36px 5vw}}
 </style></head>
 <body><header><h1>Design <i>previews</i></h1><p>Interactive concepts · Demo content only</p></header>
 <main>
-<a href="./nabi-nails/index.html"><img src="./nabi-nails/cover.jpg" alt=""><h2>Nabi Nails<span aria-hidden="true">↗</span></h2><p>Beauty & retail</p></a>
+<article>
+  <a class="preview" href="./nabi-nails/index.html"><img src="./nabi-nails/cover.jpg" alt=""><h2>Nabi Nails<span aria-hidden="true">↗</span></h2></a>
+  <div class="details">
+    <p>Beauty &amp; retail</p>
+    <a class="guide" href="./nabi-nails-design-guide/index.html">
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
+      View design guide
+    </a>
+  </div>
+</article>
 <a href="./birami-kuruwa/index.html"><img src="./birami-kuruwa/cover.jpg" alt=""><h2>Birami Kuruwa<span aria-hidden="true">↗</span></h2><p>Home & hospital care</p></a>
 <a href="./kothakhoj/index.html"><img src="./kothakhoj/cover.jpg" alt=""><h2>KothaKhoj<span aria-hidden="true">↗</span></h2><p>Rental listings</p></a>
 <a href="./dasna-ghar-nepal/index.html"><img src="./dasna-ghar-nepal/cover.jpg" alt=""><h2>Dasna Ghar Nepal<span aria-hidden="true">↗</span></h2><p>Bedding & home</p></a>
 <a href="./deny-healthcare/index.html"><img src="./deny-healthcare/cover.jpg" alt=""><h2>Deny Healthcare<span aria-hidden="true">↗</span></h2><p>Pharmacy & delivery</p></a>
-<a href="./nabi-nails-design-guide/index.html"><img src="./nabi-nails-design-guide/cover.jpg" alt=""><h2>Nabi Nails Design Guide<span aria-hidden="true">↗</span></h2><p>Colour, type &amp; layout</p></a>
 </main></body></html>
